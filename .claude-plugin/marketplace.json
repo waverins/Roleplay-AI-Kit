@@ -1,0 +1,14 @@
+{
+  "name": "roleplay-kit",
+  "description": "Skills for long roleplays and interactive fiction.",
+  "owner": {
+    "name": "Roleplay Kit contributors"
+  },
+  "plugins": [
+    {
+      "name": "roleplay-kit",
+      "source": "./",
+      "description": "Three skills for long roleplays: run the scene, keep a story bible, and redo scenes that went wrong."
+    }
+  ]
+}

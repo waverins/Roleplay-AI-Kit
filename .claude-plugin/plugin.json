@@ -1,0 +1,10 @@
+{
+  "name": "roleplay-kit",
+  "version": "0.1.0",
+  "description": "Three skills for long roleplays: run the scene, keep a story bible, and redo scenes that went wrong.",
+  "author": {
+    "name": "Roleplay Kit contributors"
+  },
+  "license": "MIT",
+  "keywords": ["roleplay", "interactive-fiction", "storytelling", "worldbuilding"]
+}
